@@ -34,3 +34,5 @@ multiplication = 1
 for n in top_3:
       multiplication *= n[0]
 print(multiplication)
+
+print("Final Answer:", multiplication)
