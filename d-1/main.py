@@ -21,7 +21,7 @@ print(frequency)
 sorting = sorted(
       frequency.items(),
       key=lambda x: x[1],
-      reverse=True
+      reverse= False
 )
 print(sorting)
 
@@ -34,5 +34,6 @@ multiplication = 1
 for n in top_3:
       multiplication *= n[0]
 print(multiplication)
+
 
 print("Final Answer:", multiplication)
