@@ -23,9 +23,8 @@ def minimum_instructions(barcode):
             return size
 
 
-total = 0
+barcode = "".join(barcodes)
 
-for barcode in barcodes:
-    total += minimum_instructions(barcode)
+total = minimum_instructions(barcode)
 
 print("Final Answer:", total)
