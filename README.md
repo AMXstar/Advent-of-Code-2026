@@ -29,15 +29,15 @@ daily coding challenges using Python.
 
 | Day | Puzzle | Stars | Solution |
 |:---:|:---|:---:|:---:|
-| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐⭐ | [Python](./d-1/) |
-| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐⭐ | [Python](./d-2/) |
-| 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐⭐ | [Python](./d-3/) |
-| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐⭐ | [Python](./d-4/) |
-| 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐⭐ | [Python](./d-5/) |
-| 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ | [Python](./d-6/) |
-| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ | [Python](./d-7/) |
-| 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [Python](./d-8/) |
-| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [Python](./d-9/) |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐⭐ | [Python](./d-01/) |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐⭐ | [Python](./d-02/) |
+| 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐⭐ | [Python](./d-03/) |
+| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐⭐ | [Python](./d-04/) |
+| 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐⭐ | [Python](./d-05/) |
+| 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ | [Python](./d-06/) |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ | [Python](./d-07/) |
+| 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [Python](./d-08/) |
+| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [Python](./d-09/) |
 | 10 | [Day 10](https://adventofcode.com/2026/day/10) | ⭐⭐ | [Python](./d-10/) |
 | 11 | Coming Soon | 🌑 | — |
 | 12 | Coming Soon | 🌑 | — |

@@ -54,8 +54,8 @@ for i, line in enumerate(lines):
         if "Coming Soon" in columns[2]:
             columns[2] = f" [Day {day}](https://adventofcode.com/2026/day/{day}) "
 
-    if Path(f"d-{day}").is_dir():
-        columns[4] = f" [Python](./d-{day}/) "
+    if Path(f"d-{int(day):02d}").is_dir():
+        columns[4] = f" [Python](./d-{int(day):02d}/) "
 
     lines[i] = "|".join(columns)
 
