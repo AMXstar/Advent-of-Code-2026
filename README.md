@@ -38,7 +38,7 @@ daily coding challenges using Python.
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ | [Python](./d-7/) |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [Python](./d-8/) |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [Python](./d-9/) |
-| 10 | Coming Soon | 🌑 | — |
+| 10 | [Day 10](https://adventofcode.com/2026/day/10) | ⭐⭐ | [Python](./d-10/) |
 | 11 | Coming Soon | 🌑 | — |
 | 12 | Coming Soon | 🌑 | — |
 
