@@ -1,43 +1,36 @@
+from itertools import combinations
+
 with open("input.txt", "r") as file:
-    program = file.read().strip()
-
-print(program)
-
-
-colors = "roygbv"
-current = 0
-distance = 0
+    grid = file.read().strip().splitlines()
 
 
 
-frequency = {}
+trees = []
 
-for color in program:
-    if color in frequency:
-        frequency[color] += 1
-    else:
-        frequency[color] = 1
+for row in range(len(grid)):
+    for col in range(len(grid[row])):
+        if grid[row][col] == "#":
+            trees.append((row, col))
 
-for i in range(len(program)):
-    best_step = 0
-    best_color = None
-
-    for color in frequency:
-        if frequency[color] > 0:
-            target = colors.index(color)
-            step = (target - current) % 6
-
-            if step == 0:
-                step = 6
-
-            if step > best_step:
-                best_step = step
-                best_color = color
-
-    distance += best_step
-    current = colors.index(best_color)
-    frequency[best_color] -= 1
-
-print("final Answer:", distance)
+tree_set = set(trees)
+count = 0
 
 
+
+for (r1, c1), (r2, c2) in combinations(trees, 2):
+
+    dr = r2 - r1
+    dc = c2 - c1
+
+    if dc <= 0:
+        continue
+
+    C = (r1 + dc, c1 - dr)
+    D = (r2 + dc, c2 - dr)
+
+    if C in tree_set and D in tree_set:
+        count += 1
+
+
+
+print("Final Answer:", count)
