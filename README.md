@@ -38,8 +38,8 @@ daily coding challenges using Python.
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ | [Python](./d-07/) |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [Python](./d-08/) |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [Python](./d-09/) |
-| 10 | [Day 10](https://adventofcode.com/2026/day/10) | ⭐⭐ | [Python](./d-10/) |
-| 11 | [Day 11](https://adventofcode.com/2026/day/11) | ⭐⭐ | [Python](./d-11/) |
+| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐⭐ | [Python](./d-10/) |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐⭐ | [Python](./d-11/) |
 | 12 | Coming Soon | 🌑 | — |
 
 ## 💻 Concepts Explored
