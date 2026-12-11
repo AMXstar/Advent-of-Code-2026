@@ -39,7 +39,7 @@ daily coding challenges using Python.
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [Python](./d-08/) |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [Python](./d-09/) |
 | 10 | [Day 10](https://adventofcode.com/2026/day/10) | ⭐⭐ | [Python](./d-10/) |
-| 11 | Coming Soon | 🌑 | — |
+| 11 | [Day 11](https://adventofcode.com/2026/day/11) | ⭐⭐ | [Python](./d-11/) |
 | 12 | Coming Soon | 🌑 | — |
 
 ## 💻 Concepts Explored
